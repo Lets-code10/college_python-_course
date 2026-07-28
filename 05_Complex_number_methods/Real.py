@@ -3,3 +3,6 @@ z = 3 + 2j
 print(z.real) #agar onteger mein show karna hain then do it
 
 print(int(z.real)) # yaha z = container and ".real" = fuction .. 
+
+# for Jupitar - 
+print((3+2j).real)

@@ -3,7 +3,12 @@ b = 4.7
 
 # agar tumhe iss umber ka round karna hain .. 
 print(round(a))
+#  Jupitar -
+print(round(4.3)) #ouput = 4
+
 print(round(b))
+# Jupitar - 
+print(round(4.7)) # ouput = 5
 
 # pay attention plaese round fuction ka rule -
 # agar tumhara number ".5" se chota hain then output point se aage ka number ayega .. like 'a' aur agar ".5"se bada hain then output next number ayega .. just like 'b'
@@ -12,6 +17,10 @@ print(round(b))
 
 c = 4.5
 print(round(c))
+# Jupitar -
+print(round(4.5)) #output = 4
 
 d = 5.5
 print(round(d))
+# for Jupitar -
+print(round(5.5)) #output = 6

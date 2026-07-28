@@ -1,3 +1,4 @@
+# for Jupitar - 
 # you have to use type function yo get the type - print(type(xyz))
 # for string
 print(type("Anuj")) #the output is - class'str' , means string

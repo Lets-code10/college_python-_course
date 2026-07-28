@@ -1,4 +1,4 @@
-# syntax - ("{:xd}".format(number)) 
+# syntax - ("{:xd}".format(number))  yaha x pe koi bhi number de sakte ho
 
 print("{:05d}".format(34))
 # output = 00034
