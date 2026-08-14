@@ -1,0 +1,26 @@
+# yaha mainly 2 types of conditions use hota hain -
+# break conditions
+i = 1
+while i < 6:
+    print(i)
+    i += 1
+    if i == 3:
+        break # break ka matlab jaab i jab 25 ho ajye loops ko stop kar do .. break le lo
+
+# for "for loops"
+for j in range(1, 6):
+    print(j)
+    if j == 3:
+        break
+
+
+#continue conditions-
+
+x = 1
+while x < 6:
+    x += 1
+    if x == 2:
+        continue
+    print(x) # continue statement ka matlab.. jab x == 25 ho jaye  uss number ko chhod ke baaki number ko print karo..
+
+# same for "for loops".. try it yourself 
